@@ -6,4 +6,4 @@
 
 [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T06/BookTruck/wiki/User-Interface)
 
-[Object-Oriented Analysis](https://github.com/CMPUT301F20T06/BookTruck/wiki/OOA)
+[Object-Oriented Analysis](https://github.com/CMPUT301F20T06/BookTruck/wiki/Object-Oriented-Analysis)

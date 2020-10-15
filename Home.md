@@ -2,7 +2,7 @@
 <img src="https://mobile-cuisine.com/wp-content/uploads/2013/07/penguin-book-truck.jpg" alt="" />
 <h2>Part 1: Project Preparation </h2>
 
-<h3>Product Backlog</h3>
+<a src="https://github.com/CMPUT301F20T06/BookTruck/wiki/Product-Backlog">Product Backlog</a>
 
 <h3>User Interface Mockups and Storyboard Sequences</h3>
 

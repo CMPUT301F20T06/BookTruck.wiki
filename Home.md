@@ -10,7 +10,7 @@
 
 <h2>Part 3: Half-Way Checkpoint </h2>
 
-[Product Backlog](https://github.com/CMPUT301F20T06/BookTruck/wiki/Product-Backlog)
+[Product Backlog & Sprint Plan](https://github.com/CMPUT301F20T06/BookTruck/wiki/Product-Backlog)
 
 [Addressing Feedback](https://github.com/CMPUT301F20T06/BookTruck/wiki/Part-2:-Addressing-Feedback)
 

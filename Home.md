@@ -4,7 +4,7 @@
 
 [Product Backlog](https://github.com/CMPUT301F20T06/BookTruck/wiki/Product-Backlog)
 
-[User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T06/BookTruck/wiki/User-Interface)
+[User Interface](https://github.com/CMPUT301F20T06/BookTruck/wiki/User-Interface)
 
 [Object-Oriented Analysis](https://github.com/CMPUT301F20T06/BookTruck/wiki/Object-Oriented-Analysis)
 
@@ -13,4 +13,6 @@
 [Product Backlog](https://github.com/CMPUT301F20T06/BookTruck/wiki/Product-Backlog)
 
 [Addressing Feedback](https://github.com/CMPUT301F20T06/BookTruck/wiki/Part-2:-Addressing-Feedback)
+
+[User Interface](https://github.com/CMPUT301F20T06/BookTruck/wiki/User-Interface)
 

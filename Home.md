@@ -1,9 +1,13 @@
 <h1>Welcome to the BookTruck wiki!</h1>
 <img src="https://mobile-cuisine.com/wp-content/uploads/2013/07/penguin-book-truck.jpg" alt="" />
-<h2>Part 1: Project Preparation </h2>
+<h2>Part 2: Project Preparation </h2>
 
 [Product Backlog](https://github.com/CMPUT301F20T06/BookTruck/wiki/Product-Backlog)
 
 [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T06/BookTruck/wiki/User-Interface)
 
 [Object-Oriented Analysis](https://github.com/CMPUT301F20T06/BookTruck/wiki/Object-Oriented-Analysis)
+
+<h2>Part 3: Half-Way Checkpoint </h2>
+
+[Product Backlog](https://github.com/CMPUT301F20T06/BookTruck/wiki/Product-Backlog)

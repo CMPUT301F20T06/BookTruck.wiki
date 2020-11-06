@@ -16,3 +16,5 @@
 
 [User Interface](https://github.com/CMPUT301F20T06/BookTruck/wiki/User-Interface)
 
+[Object-Oriented Analysis (UML)](https://github.com/CMPUT301F20T06/BookTruck/wiki/Project3---UML)
+

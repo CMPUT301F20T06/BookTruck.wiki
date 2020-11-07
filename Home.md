@@ -14,7 +14,7 @@
 
 [Addressing Feedback](https://github.com/CMPUT301F20T06/BookTruck/wiki/Part-2:-Addressing-Feedback)
 
-[User Interface](https://github.com/CMPUT301F20T06/BookTruck/wiki/User-Interface)
+[User Interface](https://github.com/CMPUT301F20T06/BookTruck/wiki/Project3---User-Interface)
 
 [Object-Oriented Analysis (UML)](https://github.com/CMPUT301F20T06/BookTruck/wiki/Project3---UML)
 

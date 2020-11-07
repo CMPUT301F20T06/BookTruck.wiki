@@ -12,7 +12,7 @@
 
 [Product Backlog & Sprint Plan](https://github.com/CMPUT301F20T06/BookTruck/wiki/Product-Backlog)
 
-[Addressing Feedback](https://github.com/CMPUT301F20T06/BookTruck/wiki/Part-2:-Addressing-Feedback)
+[Addressing Feedback](https://github.com/CMPUT301F20T06/BookTruck/wiki/Project3---Addressing-Feedback)
 
 [User Interface](https://github.com/CMPUT301F20T06/BookTruck/wiki/Project3---User-Interface)
 

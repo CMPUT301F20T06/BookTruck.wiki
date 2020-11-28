@@ -18,7 +18,7 @@
 
 [Object-Oriented Analysis (UML)](https://github.com/CMPUT301F20T06/BookTruck/wiki/Project3---UML)
 
-<h2>Part 4: Final project </ h2>
+<h2>Part 4: Final project </h2>
 
 [Product Backlog & Sprint Plan](https://github.com/CMPUT301F20T06/BookTruck/wiki/Product-Backlog)
 

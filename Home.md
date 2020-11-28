@@ -17,4 +17,7 @@
 [User Interface](https://github.com/CMPUT301F20T06/BookTruck/wiki/Project3---User-Interface)
 
 [Object-Oriented Analysis (UML)](https://github.com/CMPUT301F20T06/BookTruck/wiki/Project3---UML)
+<h2>Part 4: Final project </ h2>
+[Product Backlog & Sprint Plan]()
+[Addressing Feedback](https://github.com/CMPUT301F20T06/BookTruck/wiki/Addressing-Feedback)
 

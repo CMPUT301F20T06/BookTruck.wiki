@@ -2,7 +2,10 @@ Trackable Link:
 
 [Project 3, Sprint 1](https://trello.com/b/iTnXvgPx/booktruck-scrum-sprint1)
 
-[Project 3, SPrint 2](https://trello.com/b/XliS3j6Z/booktruck-sprint2)
+[Project 3, Sprint 2](https://trello.com/b/XliS3j6Z/booktruck-sprint2)
+
+[Project 4](https://trello.com/b/ZvPsMvxI/booktruck-sprint3)
+
 | Identifier  | User Story Name                                                                                                                | User Role      | Rationale                                                                                                                                                | Size | Risk Level |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ---- | ---------- |
 | US 01.01.01 | Add a book in my books, each denoted with a description (at least title, author, and ISBN)                                     | Owner          | Let others know what books are available to borrow and their basic information                                                                           | 5    | low        |

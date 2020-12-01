@@ -1,1 +1,1 @@
-<img src="https://picspie.s3.ca-central-1.amazonaws.com/301project/project4UI.png" />
+<img src="https://firebasestorage.googleapis.com/v0/b/booktruck-64e8a.appspot.com/o/301ProjectDesign-Blueprint.png?alt=media&token=c43192aa-8ea7-430d-aa0d-1f780bd5db97" />
